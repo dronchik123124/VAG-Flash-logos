@@ -1,2 +1,2459 @@
 schema_version: 1
-images: []
+images:
+- file: 109fm-1418.png
+  station: 109FM
+  source_url: https://slukhay.com/uk/stations/109fm-1418
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: 181fm-old-school-hiphoprnb-1531.png
+  station: 181.FM - Old School HipHop/RnB
+  source_url: https://slukhay.com/uk/stations/181fm-old-school-hiphoprnb-1531
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: 181fm-the-vibe-of-vegas.png
+  station: The Vibe of Vegas
+  source_url: https://slukhay.com/uk/stations/181fm-the-vibe-of-vegas
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: 1fm-alternative-rock-x-hits-radio.png
+  station: 1.FM - Alternative Rock X Hits Radio
+  source_url: https://slukhay.com/uk/stations/1fm-alternative-rock-x-hits-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: 1fm-kids-fm.png
+  station: 1.FM - Kids FM
+  source_url: https://slukhay.com/uk/stations/1fm-kids-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: 1fm-slow-jamz-radio.png
+  station: 1.FM - Slow Jamz Radio
+  source_url: https://slukhay.com/uk/stations/1fm-slow-jamz-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: 1live-1620.png
+  station: WDR 1 LIVE
+  source_url: https://slukhay.com/uk/stations/1live-1620
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: 1xtra-bbc.png
+  station: 1Xtra (BBC)
+  source_url: https://slukhay.com/uk/stations/1xtra-bbc
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: 20ft-radio.png
+  station: 20ft Radio
+  source_url: https://slukhay.com/uk/stations/20ft-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: 3dx-sammie-party-house.png
+  station: 3DX Sammie Party House
+  source_url: https://slukhay.com/uk/stations/3dx-sammie-party-house
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: 7-rays-radio.png
+  station: 7 Rays Radio
+  source_url: https://slukhay.com/uk/stations/7-rays-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: 90s90s-hiphop-rap-2411.png
+  station: 90s90s HipHop & Rap
+  source_url: https://slukhay.com/uk/stations/90s90s-hiphop-rap-2411
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: abc-news-radio-2943.png
+  station: ABC News Radio
+  source_url: https://slukhay.com/uk/stations/abc-news-radio-2943
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: abn-radio.png
+  station: ABN Radio
+  source_url: https://slukhay.com/uk/stations/abn-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: absolute-radio-70s.png
+  station: Absolute Radio 70s
+  source_url: https://slukhay.com/uk/stations/absolute-radio-70s
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: absolute-radio-90s.png
+  station: Absolute Radio 90s
+  source_url: https://slukhay.com/uk/stations/absolute-radio-90s
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: adroit-jazz-underground-3196.png
+  station: Adroit Jazz Underground
+  source_url: https://slukhay.com/uk/stations/adroit-jazz-underground-3196
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: afn-360-tokyo.png
+  station: AFN 360 TOKYO
+  source_url: https://slukhay.com/uk/stations/afn-360-tokyo
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: akkerman-radio.png
+  station: Akkerman Radio
+  source_url: https://slukhay.com/uk/stations/akkerman-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: allzic-radio-disney.png
+  station: Allzic Radio Disney
+  source_url: https://slukhay.com/uk/stations/allzic-radio-disney
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: antenne-bayern-chillout-3883.png
+  station: Antenne Bayern - Chillout
+  source_url: https://slukhay.com/uk/stations/antenne-bayern-chillout-3883
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: antyradio-classic-rock-4070.png
+  station: Antyradio Classic Rock
+  source_url: https://slukhay.com/uk/stations/antyradio-classic-rock-4070
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: antyradio.png
+  station: Antyradio
+  source_url: https://slukhay.com/uk/stations/antyradio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: armiya-fm-946.png
+  station: Армія FM
+  source_url: https://slukhay.com/uk/stations/armiya-fm-946
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: avtoradio-ukrayina.png
+  station: Авторадіо Україна
+  source_url: https://slukhay.com/uk/stations/avtoradio-ukrayina
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: baba-misha.png
+  station: Baba Misha
+  source_url: https://slukhay.com/uk/stations/baba-misha
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: baby-radio.png
+  station: Baby Radio
+  source_url: https://slukhay.com/uk/stations/baby-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: bbc-radio-1-4961.png
+  station: BBC Radio 1
+  source_url: https://slukhay.com/uk/stations/bbc-radio-1-4961
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: bbc-radio-2-4973.png
+  station: BBC Radio 2
+  source_url: https://slukhay.com/uk/stations/bbc-radio-2-4973
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: bbc-world-service-5021.png
+  station: BBC World Service
+  source_url: https://slukhay.com/uk/stations/bbc-world-service-5021
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: beachgrooves-radio-5056.png
+  station: BeachGrooves Radio
+  source_url: https://slukhay.com/uk/stations/beachgrooves-radio-5056
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: best-fm-41120.png
+  station: Best FM
+  source_url: https://slukhay.com/uk/stations/best-fm-41120
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: big-r-radio-80s-metal-fm.png
+  station: Big R Radio - 80s Metal FM
+  source_url: https://slukhay.com/uk/stations/big-r-radio-80s-metal-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: biznes-radio.png
+  station: Бізнес Радіо
+  source_url: https://slukhay.com/uk/stations/biznes-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: blits-fm-35153.png
+  station: Бліц ФМ
+  source_url: https://slukhay.com/uk/stations/blits-fm-35153
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: bloomberg-radio-boston.png
+  station: Bloomberg Radio Boston
+  source_url: https://slukhay.com/uk/stations/bloomberg-radio-boston
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: bloomberg-radio-new-york.png
+  station: Bloomberg Radio New York
+  source_url: https://slukhay.com/uk/stations/bloomberg-radio-new-york
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: bohuslav-fm-36636.png
+  station: Богуслав-FM
+  source_url: https://slukhay.com/uk/stations/bohuslav-fm-36636
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: brody-fm-35154.png
+  station: Броди ФМ
+  source_url: https://slukhay.com/uk/stations/brody-fm-35154
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: bukovynska-khvylya.png
+  station: Радіо Буковинська хвиля
+  source_url: https://slukhay.com/uk/stations/bukovynska-khvylya
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: cadena-100-5899.png
+  station: Cadena 100
+  source_url: https://slukhay.com/uk/stations/cadena-100-5899
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: caf-del-mar-radio.png
+  station: Café del Mar Radio
+  source_url: https://slukhay.com/uk/stations/caf-del-mar-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: cafe-del-mar-calm.png
+  station: Cafe del Mar Calm
+  source_url: https://slukhay.com/uk/stations/cafe-del-mar-calm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: capital-fm-london-6206.png
+  station: Capital FM London
+  source_url: https://slukhay.com/uk/stations/capital-fm-london-6206
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: champion-radio.png
+  station: Champion Radio
+  source_url: https://slukhay.com/uk/stations/champion-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: cherie-fm-saint-etienne.png
+  station: Cherie FM Saint Etienne
+  source_url: https://slukhay.com/uk/stations/cherie-fm-saint-etienne
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: chill-41565.png
+  station: Люкс ФМ – Chill and Relax
+  source_url: https://slukhay.com/uk/stations/chill-41565
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: chilli-zet.png
+  station: Chilli Zet
+  source_url: https://slukhay.com/uk/stations/chilli-zet
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: chillout-fm.png
+  station: Chillout FM
+  source_url: https://slukhay.com/uk/stations/chillout-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: cinemix-6981.png
+  station: CINEMIX
+  source_url: https://slukhay.com/uk/stations/cinemix-6981
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: classic-fm-uk-7523.png
+  station: Classic FM UK
+  source_url: https://slukhay.com/uk/stations/classic-fm-uk-7523
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: classic-hits-radio-70-80.png
+  station: CLASSIC HITS RADIO 70 80
+  source_url: https://slukhay.com/uk/stations/classic-hits-radio-70-80
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: classic-radio-36626.png
+  station: Classic Radio
+  source_url: https://slukhay.com/uk/stations/classic-radio-36626
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: comafm-7792.png
+  station: coma.fm
+  source_url: https://slukhay.com/uk/stations/comafm-7792
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: costa-del-mar-smooth-jazz.png
+  station: Costa Del Mar Smooth Jazz
+  source_url: https://slukhay.com/uk/stations/costa-del-mar-smooth-jazz
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: dance-fm.png
+  station: Dance FM
+  source_url: https://slukhay.com/uk/stations/dance-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: deutsche-welle-radio.png
+  station: Deutsche Welle Radio
+  source_url: https://slukhay.com/uk/stations/deutsche-welle-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: discopartypl-kana-disco.png
+  station: DISCOPARTY.PL - Kanał disco
+  source_url: https://slukhay.com/uk/stations/discopartypl-kana-disco
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: dj-club-charts.png
+  station: DJ & CLUB CHARTS
+  source_url: https://slukhay.com/uk/stations/dj-club-charts
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: djfm.png
+  station: DJFM
+  source_url: https://slukhay.com/uk/stations/djfm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: dparkradio.png
+  station: DParkRadio
+  source_url: https://slukhay.com/uk/stations/dparkradio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: dzhazova-khvylya.png
+  station: Джазова Хвиля
+  source_url: https://slukhay.com/uk/stations/dzhazova-khvylya
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: ekspres-radio.png
+  station: Експрес радіо
+  source_url: https://slukhay.com/uk/stations/ekspres-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: energy-zrich-nrj.png
+  station: Energy Zürich (NRJ)
+  source_url: https://slukhay.com/uk/stations/energy-zrich-nrj
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: eska-rock.png
+  station: ESKA ROCK
+  source_url: https://slukhay.com/uk/stations/eska-rock
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: eurodance-90-radio.png
+  station: EuroDance 90 radio
+  source_url: https://slukhay.com/uk/stations/eurodance-90-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: fantasy-italo-radio.png
+  station: Fantasy Italo Radio
+  source_url: https://slukhay.com/uk/stations/fantasy-italo-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: fiesta-fm.png
+  station: Fiesta FM
+  source_url: https://slukhay.com/uk/stations/fiesta-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: filthfm.png
+  station: Filth.FM
+  source_url: https://slukhay.com/uk/stations/filthfm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: fip-10202.png
+  station: FIP
+  source_url: https://slukhay.com/uk/stations/fip-10202
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: first-fm.png
+  station: First FM
+  source_url: https://slukhay.com/uk/stations/first-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: fitness-fm.png
+  station: Fitness FM
+  source_url: https://slukhay.com/uk/stations/fitness-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: flash-radio-66946.png
+  station: Flash Radio
+  source_url: https://slukhay.com/uk/stations/flash-radio-66946
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: fox-news-radio.png
+  station: Fox News Radio
+  source_url: https://slukhay.com/uk/stations/fox-news-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: france-culture-10894.png
+  station: France Culture
+  source_url: https://slukhay.com/uk/stations/france-culture-10894
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: fresh-fm-stryy-1048-fm.png
+  station: Фреш FM
+  source_url: https://slukhay.com/uk/stations/fresh-fm-stryy-1048-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: frisky.png
+  station: Frisky
+  source_url: https://slukhay.com/uk/stations/frisky
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: fun-kids-junior.png
+  station: Fun Kids Junior
+  source_url: https://slukhay.com/uk/stations/fun-kids-junior
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: fun-kids.png
+  station: Fun Kids
+  source_url: https://slukhay.com/uk/stations/fun-kids
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: fun-radio.png
+  station: Fun Radio
+  source_url: https://slukhay.com/uk/stations/fun-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: gay-fm-brasil.png
+  station: Gay FM Brasil
+  source_url: https://slukhay.com/uk/stations/gay-fm-brasil
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: gay-fm.png
+  station: Gay FM
+  source_url: https://slukhay.com/uk/stations/gay-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: generations-rap-us.png
+  station: Generations Rap U.S
+  source_url: https://slukhay.com/uk/stations/generations-rap-us
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: gold-radio-uk.png
+  station: Gold Radio UK
+  source_url: https://slukhay.com/uk/stations/gold-radio-uk
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: happy-radio.png
+  station: Happy Radio
+  source_url: https://slukhay.com/uk/stations/happy-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: hard-rock-hell-radio.png
+  station: Hard Rock Hell Radio
+  source_url: https://slukhay.com/uk/stations/hard-rock-hell-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: heart-80s.png
+  station: Heart 80s
+  source_url: https://slukhay.com/uk/stations/heart-80s
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: heart-london-1062-mp3.png
+  station: Heart London 106.2 [MP3]
+  source_url: https://slukhay.com/uk/stations/heart-london-1062-mp3
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: heart-uk.png
+  station: Heart UK
+  source_url: https://slukhay.com/uk/stations/heart-uk
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: hit-fm-ukraine-128kbs.png
+  station: Hit FM (UKraine) - 128kb/s
+  source_url: https://slukhay.com/uk/stations/hit-fm-ukraine-128kbs
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: hot-108-jamz.png
+  station: Hot 108 Jamz
+  source_url: https://slukhay.com/uk/stations/hot-108-jamz
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: hromadske-radio.png
+  station: Громадське радіо
+  source_url: https://slukhay.com/uk/stations/hromadske-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: hulyay-radio.png
+  station: Гуляй Радіо
+  source_url: https://slukhay.com/uk/stations/hulyay-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: hutsulska-stolytsya.png
+  station: Гуцульська столиця
+  source_url: https://slukhay.com/uk/stations/hutsulska-stolytsya
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: i-love-kebab.png
+  station: I Love Kebab Radio
+  source_url: https://slukhay.com/uk/stations/i-love-kebab
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: ibiza-fm.png
+  station: Ibiza FM
+  source_url: https://slukhay.com/uk/stations/ibiza-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: idobi-howl.png
+  station: idobi Howl
+  source_url: https://slukhay.com/uk/stations/idobi-howl
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: indie88.png
+  station: Indie88
+  source_url: https://slukhay.com/uk/stations/indie88
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: informator-fm.png
+  station: Informator FM
+  source_url: https://slukhay.com/uk/stations/informator-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: intense-radio.png
+  station: Intense Radio
+  source_url: https://slukhay.com/uk/stations/intense-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: italia-italia-70.png
+  station: ITALIA Italia 70
+  source_url: https://slukhay.com/uk/stations/italia-italia-70
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: jazz-radio-blues-13452.png
+  station: Jazz Radio Blues
+  source_url: https://slukhay.com/uk/stations/jazz-radio-blues-13452
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: k-pop-24.png
+  station: K-Pop 24
+  source_url: https://slukhay.com/uk/stations/k-pop-24
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: k-pop-radio.png
+  station: K-pop Radio
+  source_url: https://slukhay.com/uk/stations/k-pop-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kardan-radio.png
+  station: Кардан Радіо
+  source_url: https://slukhay.com/uk/stations/kardan-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kazka-radio-kultura.png
+  station: Казка Радіо Культура
+  source_url: https://slukhay.com/uk/stations/kazka-radio-kultura
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kexp.png
+  station: KEXP
+  source_url: https://slukhay.com/uk/stations/kexp
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: khit-fm-suchasni-khity.png
+  station: Хіт FM Сучасні хіти
+  source_url: https://slukhay.com/uk/stations/khit-fm-suchasni-khity
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: khit-fm.png
+  station: Хіт FM
+  source_url: https://slukhay.com/uk/stations/khit-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kiss-fm-algarve.png
+  station: Kiss FM Algarve
+  source_url: https://slukhay.com/uk/stations/kiss-fm-algarve
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kiss-fm-deep.png
+  station: Kiss FM Deep
+  source_url: https://slukhay.com/uk/stations/kiss-fm-deep
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kiss-fm-digital-hd-14302.png
+  station: Kiss FM Digital HD
+  source_url: https://slukhay.com/uk/stations/kiss-fm-digital-hd-14302
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kiss-fm-khks.png
+  station: KIIS-FM (KHKS)
+  source_url: https://slukhay.com/uk/stations/kiss-fm-khks
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kiss-fm-ukrainian.png
+  station: Kiss FM Ukrainian
+  source_url: https://slukhay.com/uk/stations/kiss-fm-ukrainian
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kiss-fm.png
+  station: Kiss FM
+  source_url: https://slukhay.com/uk/stations/kiss-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kool-105.png
+  station: KOOL 105
+  source_url: https://slukhay.com/uk/stations/kool-105
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: krayina-fm-35207.png
+  station: Країна ФМ
+  source_url: https://slukhay.com/uk/stations/krayina-fm-35207
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kredens-cafe-radio.png
+  station: Kredens Cafe Radio
+  source_url: https://slukhay.com/uk/stations/kredens-cafe-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kroq-1067-14879.png
+  station: Kroq 106.7
+  source_url: https://slukhay.com/uk/stations/kroq-1067-14879
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: krrl-real-923.png
+  station: KRRL Real 92.3
+  source_url: https://slukhay.com/uk/stations/krrl-real-923
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: kyiv-98-fm.png
+  station: Kyiv 98 FM
+  source_url: https://slukhay.com/uk/stations/kyiv-98-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: liqui-radio-16230.png
+  station: Liqui Radio
+  source_url: https://slukhay.com/uk/stations/liqui-radio-16230
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: los40-classic.png
+  station: LOS40 Classic
+  source_url: https://slukhay.com/uk/stations/los40-classic
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lounge-fm-16655.png
+  station: Lounge FM
+  source_url: https://slukhay.com/uk/stations/lounge-fm-16655
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lounge-fm-acoustic.png
+  station: Lounge FM Acoustic
+  source_url: https://slukhay.com/uk/stations/lounge-fm-acoustic
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lounge-fm-chill-out.png
+  station: Lounge FM Chill Out
+  source_url: https://slukhay.com/uk/stations/lounge-fm-chill-out
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lounge-fm-terrace.png
+  station: Lounge FM Terrace
+  source_url: https://slukhay.com/uk/stations/lounge-fm-terrace
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: love-fm-41962.png
+  station: Love FM
+  source_url: https://slukhay.com/uk/stations/love-fm-41962
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lullabies.png
+  station: Lullabies
+  source_url: https://slukhay.com/uk/stations/lullabies
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lux-fm-dance.png
+  station: Люкс ФМ Dance
+  source_url: https://slukhay.com/uk/stations/lux-fm-dance
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lux-fm-latino.png
+  station: Люкс ФМ Latino
+  source_url: https://slukhay.com/uk/stations/lux-fm-latino
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lux-fm-sport.png
+  station: Люкс ФМ Sport
+  source_url: https://slukhay.com/uk/stations/lux-fm-sport
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lvivska-khvylya.png
+  station: Львівська хвиля
+  source_url: https://slukhay.com/uk/stations/lvivska-khvylya
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lyuks-fm-anekdot.png
+  station: Люкс ФМ Анекдот
+  source_url: https://slukhay.com/uk/stations/lyuks-fm-anekdot
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lyuks-fm-ibiza.png
+  station: Люкс ФМ Ibiza
+  source_url: https://slukhay.com/uk/stations/lyuks-fm-ibiza
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lyuks-fm-k-pop.png
+  station: Люкс ФМ K-POP
+  source_url: https://slukhay.com/uk/stations/lyuks-fm-k-pop
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lyuks-fm-kyyiv.png
+  station: Люкс FM
+  source_url: https://slukhay.com/uk/stations/lyuks-fm-kyyiv
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lyuks-fm-lviv-38.png
+  station: Люкс FM Львів
+  source_url: https://slukhay.com/uk/stations/lyuks-fm-lviv-38
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lyuks-fm-romantic.png
+  station: Люкс ФМ Romantic
+  source_url: https://slukhay.com/uk/stations/lyuks-fm-romantic
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: lyuks-fm-tilky-khity.png
+  station: Люкс ФМ. Тільки Люкс Хіти
+  source_url: https://slukhay.com/uk/stations/lyuks-fm-tilky-khity
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: magic-fm-16990.png
+  station: Magic FM
+  source_url: https://slukhay.com/uk/stations/magic-fm-16990
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: magic-radio.png
+  station: Magic Radio
+  source_url: https://slukhay.com/uk/stations/magic-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: mangoradio.png
+  station: MANGORADIO
+  source_url: https://slukhay.com/uk/stations/mangoradio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: melodiya-fm-disco.png
+  station: Мелодія FM Disco
+  source_url: https://slukhay.com/uk/stations/melodiya-fm-disco
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: melodiya-fm-romantic.png
+  station: Мелодія FM Romantic
+  source_url: https://slukhay.com/uk/stations/melodiya-fm-romantic
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: melodiya-fm.png
+  station: Мелодія FM
+  source_url: https://slukhay.com/uk/stations/melodiya-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: melodiya-int.png
+  station: Мелодія FM International
+  source_url: https://slukhay.com/uk/stations/melodiya-int
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: meloradio.png
+  station: Meloradio
+  source_url: https://slukhay.com/uk/stations/meloradio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: mfm-36635.png
+  station: MFM
+  source_url: https://slukhay.com/uk/stations/mfm-36635
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: mfm-ukraine.png
+  station: MFM Ukraine
+  source_url: https://slukhay.com/uk/stations/mfm-ukraine
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: minatrixfm-66968.png
+  station: Minatrix.FM
+  source_url: https://slukhay.com/uk/stations/minatrixfm-66968
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: misto-fm-66995.png
+  station: Місто FM
+  source_url: https://slukhay.com/uk/stations/misto-fm-66995
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: misto-fm.png
+  station: Misto FM
+  source_url: https://slukhay.com/uk/stations/misto-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: mousse-radio-17895.png
+  station: Mousse Radio
+  source_url: https://slukhay.com/uk/stations/mousse-radio-17895
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: music-radio-66944.png
+  station: Music Radio
+  source_url: https://slukhay.com/uk/stations/music-radio-66944
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: my-ukrayina.png
+  station: Радіо Ми – Україна
+  source_url: https://slukhay.com/uk/stations/my-ukrayina
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: nadvirna-fm.png
+  station: Надвірна FM
+  source_url: https://slukhay.com/uk/stations/nadvirna-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: nashe-radio.png
+  station: Наше Радіо
+  source_url: https://slukhay.com/uk/stations/nashe-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: nightride-fm-18534.png
+  station: Nightride FM
+  source_url: https://slukhay.com/uk/stations/nightride-fm-18534
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: nostalgie-france.png
+  station: Nostalgie France
+  source_url: https://slukhay.com/uk/stations/nostalgie-france
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: npr-newscast.png
+  station: NPR Newscast
+  source_url: https://slukhay.com/uk/stations/npr-newscast
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: nrg.png
+  station: NRJ Radio
+  source_url: https://slukhay.com/uk/stations/nrg
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: nrj-hip-hop.png
+  station: NRJ Hip-Hop
+  source_url: https://slukhay.com/uk/stations/nrj-hip-hop
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: nrj-ukrayina.png
+  station: NRJ Україна
+  source_url: https://slukhay.com/uk/stations/nrj-ukrayina
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: nrj-world.png
+  station: NRJ world
+  source_url: https://slukhay.com/uk/stations/nrj-world
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: nrk-mp3-66979.png
+  station: NRK mP3
+  source_url: https://slukhay.com/uk/stations/nrk-mp3-66979
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: okey-fm-41117.png
+  station: ОК FM
+  source_url: https://slukhay.com/uk/stations/okey-fm-41117
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: opishnya-fm.png
+  station: Опішня ФМ
+  source_url: https://slukhay.com/uk/stations/opishnya-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: perets-fm.png
+  station: Перець ФМ
+  source_url: https://slukhay.com/uk/stations/perets-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: pershe-miske-radio-odesa.png
+  station: Перше міське радіо (Одеса)
+  source_url: https://slukhay.com/uk/stations/pershe-miske-radio-odesa
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: podilske-radio.png
+  station: Подільське Радіо
+  source_url: https://slukhay.com/uk/stations/podilske-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: power-fm-ukrayina.png
+  station: POWER FM
+  source_url: https://slukhay.com/uk/stations/power-fm-ukrayina
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: pryamyy-fm.png
+  station: Прямий ФМ
+  source_url: https://slukhay.com/uk/stations/pryamyy-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-10-35267.png
+  station: Радіо 10
+  source_url: https://slukhay.com/uk/stations/radio-10-35267
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-105-hiphop-rnb.png
+  station: Radio 105 - HipHop & RnB
+  source_url: https://slukhay.com/uk/stations/radio-105-hiphop-rnb
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-357.png
+  station: Radio 357
+  source_url: https://slukhay.com/uk/stations/radio-357
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-bayraktar-30.png
+  station: Радіо Байрактар
+  source_url: https://slukhay.com/uk/stations/radio-bayraktar-30
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-black.png
+  station: Radio Black
+  source_url: https://slukhay.com/uk/stations/radio-black
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-bob-rockabilly.png
+  station: Radio BOB Rockabilly
+  source_url: https://slukhay.com/uk/stations/radio-bob-rockabilly
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-buh.png
+  station: Радіо БУГ
+  source_url: https://slukhay.com/uk/stations/radio-buh
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-c4-54098.png
+  station: Радіо C4
+  source_url: https://slukhay.com/uk/stations/radio-c4-54098
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-c4.png
+  station: C4 FM
+  source_url: https://slukhay.com/uk/stations/radio-c4
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-decibel.png
+  station: Radio Decibel
+  source_url: https://slukhay.com/uk/stations/radio-decibel
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-deejay-22522.png
+  station: Radio Deejay
+  source_url: https://slukhay.com/uk/stations/radio-deejay-22522
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-dim.png
+  station: Радіо дім
+  source_url: https://slukhay.com/uk/stations/radio-dim
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-druzi.png
+  station: Радіо DrUzi
+  source_url: https://slukhay.com/uk/stations/radio-druzi
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-dzhaz.png
+  station: Радіо Джаз
+  source_url: https://slukhay.com/uk/stations/radio-dzhaz
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-dzvony.png
+  station: Радіо Дзвони
+  source_url: https://slukhay.com/uk/stations/radio-dzvony
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-fest.png
+  station: Radio FEST
+  source_url: https://slukhay.com/uk/stations/radio-fest
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-fg.png
+  station: Radio FG
+  source_url: https://slukhay.com/uk/stations/radio-fg
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-fm-halychyna.png
+  station: Радіо FM Галичина
+  source_url: https://slukhay.com/uk/stations/radio-fm-halychyna
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-gold-ukraine.png
+  station: Radio Gold
+  source_url: https://slukhay.com/uk/stations/radio-gold-ukraine
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-holos-nadiyi.png
+  station: Радіо Голос Надії
+  source_url: https://slukhay.com/uk/stations/radio-holos-nadiyi
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-holos-stryya.png
+  station: Голос Стрия
+  source_url: https://slukhay.com/uk/stations/radio-holos-stryya
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-indie-ua.png
+  station: Radio Indie UA
+  source_url: https://slukhay.com/uk/stations/radio-indie-ua
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-indiua.png
+  station: Радіо Інді.UA
+  source_url: https://slukhay.com/uk/stations/radio-indiua
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-italia.png
+  station: Radio Italia
+  source_url: https://slukhay.com/uk/stations/radio-italia
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-italiana-66945.png
+  station: Radio Italiana
+  source_url: https://slukhay.com/uk/stations/radio-italiana-66945
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-kalush-fm.png
+  station: Калуш ФМ
+  source_url: https://slukhay.com/uk/stations/radio-kalush-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-khartiya.png
+  station: Радіо Хартія
+  source_url: https://slukhay.com/uk/stations/radio-khartiya
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-khvylya-hir-35334.png
+  station: Радіо Хвиля гір
+  source_url: https://slukhay.com/uk/stations/radio-khvylya-hir-35334
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-kozachok.png
+  station: Радіо Козачок
+  source_url: https://slukhay.com/uk/stations/radio-kozachok
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-kryvbas.png
+  station: Радіо КРИВБАС
+  source_url: https://slukhay.com/uk/stations/radio-kryvbas
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-kultura.png
+  station: Радіо Культура
+  source_url: https://slukhay.com/uk/stations/radio-kultura
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-kuresh.png
+  station: Радіо Kuresh
+  source_url: https://slukhay.com/uk/stations/radio-kuresh
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-kyyiv-fm.png
+  station: РАДІО КИЇВ FM
+  source_url: https://slukhay.com/uk/stations/radio-kyyiv-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-lampa.png
+  station: Радіо Лампа
+  source_url: https://slukhay.com/uk/stations/radio-lampa
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-m-36631.png
+  station: Radio M
+  source_url: https://slukhay.com/uk/stations/radio-m-36631
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-m-41116.png
+  station: Радіо М
+  source_url: https://slukhay.com/uk/stations/radio-m-41116
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-maksymum.png
+  station: Радіо Максимум
+  source_url: https://slukhay.com/uk/stations/radio-maksymum
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-mariya.png
+  station: Радіо Марія
+  source_url: https://slukhay.com/uk/stations/radio-mariya
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-maryja-24111.png
+  station: Radio Maryja
+  source_url: https://slukhay.com/uk/stations/radio-maryja-24111
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-mehapolis.png
+  station: Мегаполіс
+  source_url: https://slukhay.com/uk/stations/radio-mehapolis
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-miami.png
+  station: Радіо Маямі
+  source_url: https://slukhay.com/uk/stations/radio-miami
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-misto-nad-buhom.png
+  station: Радіо Місто над Бугом
+  source_url: https://slukhay.com/uk/stations/radio-misto-nad-buhom
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-my-z-ukrayiny-35302.png
+  station: Радіо Ми з України
+  source_url: https://slukhay.com/uk/stations/radio-my-z-ukrayiny-35302
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-nakypilo.png
+  station: Радіо Накипіло
+  source_url: https://slukhay.com/uk/stations/radio-nakypilo
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-nezalezhnist-41118.png
+  station: Незалежність
+  source_url: https://slukhay.com/uk/stations/radio-nezalezhnist-41118
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-nostalgie-99-fm.png
+  station: Радіо Ностальжі
+  source_url: https://slukhay.com/uk/stations/radio-nostalgie-99-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-novaline.png
+  station: Радіо NovaLine
+  source_url: https://slukhay.com/uk/stations/radio-novaline
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-novyy-den.png
+  station: Радіо Новий День
+  source_url: https://slukhay.com/uk/stations/radio-novyy-den
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-nv.png
+  station: Радіо НВ
+  source_url: https://slukhay.com/uk/stations/radio-nv
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-paradise-main-mix.png
+  station: Radio Paradise (Main Mix)
+  source_url: https://slukhay.com/uk/stations/radio-paradise-main-mix
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-pershe.png
+  station: Перше Радіо FM1
+  source_url: https://slukhay.com/uk/stations/radio-pershe
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-plus-24966.png
+  station: Radio Plus
+  source_url: https://slukhay.com/uk/stations/radio-plus-24966
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-pogoda.png
+  station: Radio Pogoda
+  source_url: https://slukhay.com/uk/stations/radio-pogoda
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-pomme-dapi.png
+  station: Radio Pomme D'api
+  source_url: https://slukhay.com/uk/stations/radio-pomme-dapi
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-promin.png
+  station: Радіо Промінь
+  source_url: https://slukhay.com/uk/stations/radio-promin
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-pryshchepkin.png
+  station: Radio Прищепкін TOP40 UA
+  source_url: https://slukhay.com/uk/stations/radio-pryshchepkin
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-ptrk.png
+  station: Радіо ПТРК
+  source_url: https://slukhay.com/uk/stations/radio-ptrk
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-pyatnytsya.png
+  station: Радіо П‘ятниця
+  source_url: https://slukhay.com/uk/stations/radio-pyatnytsya
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-radekhiv.png
+  station: Радіо Радехів
+  source_url: https://slukhay.com/uk/stations/radio-radekhiv
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-rai.png
+  station: Радіо РАІ
+  source_url: https://slukhay.com/uk/stations/radio-rai
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-relax-cafe.png
+  station: Radio Relax Cafe
+  source_url: https://slukhay.com/uk/stations/radio-relax-cafe
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-relax-instrumental.png
+  station: Radio Relax Instrumental
+  source_url: https://slukhay.com/uk/stations/radio-relax-instrumental
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-relax.png
+  station: Радіо Relax
+  source_url: https://slukhay.com/uk/stations/radio-relax
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-respect.png
+  station: Радіо RESPECT
+  source_url: https://slukhay.com/uk/stations/radio-respect
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-ritmo-latino.png
+  station: Radio Ritmo Latino
+  source_url: https://slukhay.com/uk/stations/radio-ritmo-latino
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-rmf-maxxx.png
+  station: Radio RMF MAXXX
+  source_url: https://slukhay.com/uk/stations/radio-rmf-maxxx
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-roks-ballads.png
+  station: Radio ROKS Ballads
+  source_url: https://slukhay.com/uk/stations/radio-roks-ballads
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-roks-ukrainian.png
+  station: Radio ROKS Ukrainian
+  source_url: https://slukhay.com/uk/stations/radio-roks-ukrainian
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-roks.png
+  station: Radio ROKS
+  source_url: https://slukhay.com/uk/stations/radio-roks
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-samara.png
+  station: Радіо Самара
+  source_url: https://slukhay.com/uk/stations/radio-samara
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-shanson-36643.png
+  station: Радіо Шансон
+  source_url: https://slukhay.com/uk/stations/radio-shanson-36643
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-shanson.png
+  station: Radio Shanson
+  source_url: https://slukhay.com/uk/stations/radio-shanson
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-shlyaher-fm.png
+  station: Радіо Шлягер FM
+  source_url: https://slukhay.com/uk/stations/radio-shlyaher-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-silpo.png
+  station: Радіо Сільпо
+  source_url: https://slukhay.com/uk/stations/radio-silpo
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-skovoroda.png
+  station: Radio Skovoroda
+  source_url: https://slukhay.com/uk/stations/radio-skovoroda
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-sokal.png
+  station: Сокаль
+  source_url: https://slukhay.com/uk/stations/radio-sokal
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-sprotyv.png
+  station: Радіо Sprotyv
+  source_url: https://slukhay.com/uk/stations/radio-sprotyv
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-svoya-khvylya.png
+  station: Радіо Своя Хвиля
+  source_url: https://slukhay.com/uk/stations/radio-svoya-khvylya
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-syayvo.png
+  station: Радіо Сяйво
+  source_url: https://slukhay.com/uk/stations/radio-syayvo
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-takt-35333.png
+  station: Радіо Такт
+  source_url: https://slukhay.com/uk/stations/radio-takt-35333
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-trek-35330.png
+  station: Радіо Трек
+  source_url: https://slukhay.com/uk/stations/radio-trek-35330
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-vezha.png
+  station: Радіо Вежа
+  source_url: https://slukhay.com/uk/stations/radio-vezha
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-xon.png
+  station: Радіо XON
+  source_url: https://slukhay.com/uk/stations/radio-xon
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-zabava-66954.png
+  station: Радіо Забава
+  source_url: https://slukhay.com/uk/stations/radio-zabava-66954
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-zet-26630.png
+  station: Radio ZET
+  source_url: https://slukhay.com/uk/stations/radio-zet-26630
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radio-zet-chilli.png
+  station: Radio ZET Chilli
+  source_url: https://slukhay.com/uk/stations/radio-zet-chilli
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radiodim.png
+  station: Радіодім
+  source_url: https://slukhay.com/uk/stations/radiodim
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radioex-edm.png
+  station: RadioEx EDM
+  source_url: https://slukhay.com/uk/stations/radioex-edm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radiopartypl-dj-mixes-party.png
+  station: Radioparty.pl Dj Mixes Party
+  source_url: https://slukhay.com/uk/stations/radiopartypl-dj-mixes-party
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radiopikhota.png
+  station: РАДІОПІХОТА
+  source_url: https://slukhay.com/uk/stations/radiopikhota
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radiotochka.png
+  station: Радіоточка
+  source_url: https://slukhay.com/uk/stations/radiotochka
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: radivo.png
+  station: РадіВо
+  source_url: https://slukhay.com/uk/stations/radivo
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rai-radio-1-27247.png
+  station: Rai Radio 1
+  source_url: https://slukhay.com/uk/stations/rai-radio-1-27247
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rds.png
+  station: RDS
+  source_url: https://slukhay.com/uk/stations/rds
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: relax-int.png
+  station: Radio relax International
+  source_url: https://slukhay.com/uk/stations/relax-int
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: relife-fm.png
+  station: RELIFE FM
+  source_url: https://slukhay.com/uk/stations/relife-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: republika.png
+  station: Republika
+  source_url: https://slukhay.com/uk/stations/republika
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rfm-27802.png
+  station: RFM
+  source_url: https://slukhay.com/uk/stations/rfm-27802
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rmc-fr.png
+  station: RMC FR
+  source_url: https://slukhay.com/uk/stations/rmc-fr
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rmc-radio-monte-carlo-27955.png
+  station: RMC Radio Monte Carlo
+  source_url: https://slukhay.com/uk/stations/rmc-radio-monte-carlo-27955
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rmf-fm-36644.png
+  station: RMF FM
+  source_url: https://slukhay.com/uk/stations/rmf-fm-36644
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rock-24.png
+  station: Радіо Rock 24
+  source_url: https://slukhay.com/uk/stations/rock-24
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rock-antenne-28216.png
+  station: Rock Antenne
+  source_url: https://slukhay.com/uk/stations/rock-antenne-28216
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rockantenne-alternative-mp3.png
+  station: ROCKANTENNE Alternative (mp3)
+  source_url: https://slukhay.com/uk/stations/rockantenne-alternative-mp3
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rockradio-ua-rokradio-ua.png
+  station: RockRadio UA (РокРадіо UA)
+  source_url: https://slukhay.com/uk/stations/rockradio-ua-rokradio-ua
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rouge-fm-lounge.png
+  station: Rouge FM Lounge
+  source_url: https://slukhay.com/uk/stations/rouge-fm-lounge
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rtbf-tipik.png
+  station: RTBF Tipik
+  source_url: https://slukhay.com/uk/stations/rtbf-tipik
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rtl-1025-28810.png
+  station: RTL 102.5
+  source_url: https://slukhay.com/uk/stations/rtl-1025-28810
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: rtl-radio-best-of-80s.png
+  station: RTL Radio – Best of 80s
+  source_url: https://slukhay.com/uk/stations/rtl-radio-best-of-80s
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: sfera-fm.png
+  station: Сфера-ФМ
+  source_url: https://slukhay.com/uk/stations/sfera-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: slam.png
+  station: SLAM
+  source_url: https://slukhay.com/uk/stations/slam
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: slobozhanske-fm.png
+  station: Слобожанське ФМ
+  source_url: https://slukhay.com/uk/stations/slobozhanske-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: smooth-chill-29547.png
+  station: Smooth Chill
+  source_url: https://slukhay.com/uk/stations/smooth-chill-29547
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: smooth-radio-uk.png
+  station: Smooth Radio (UK)
+  source_url: https://slukhay.com/uk/stations/smooth-radio-uk
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: smoothjazzcom-320k-mp3.png
+  station: SmoothJazz.com
+  source_url: https://slukhay.com/uk/stations/smoothjazzcom-320k-mp3
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: somafm-deep-space-one.png
+  station: SomaFM - Deep Space One
+  source_url: https://slukhay.com/uk/stations/somafm-deep-space-one
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: somafm-drone-zone.png
+  station: SomaFM Drone Zone
+  source_url: https://slukhay.com/uk/stations/somafm-drone-zone
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: somafm-groove-salad-29754.png
+  station: SomaFM - Groove Salad
+  source_url: https://slukhay.com/uk/stations/somafm-groove-salad-29754
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: somafm-poptron.png
+  station: 'SomaFM: PopTron'
+  source_url: https://slukhay.com/uk/stations/somafm-poptron
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: stryy-fm.png
+  station: Радіо Стрий FM
+  source_url: https://slukhay.com/uk/stations/stryy-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: style-fm.png
+  station: STYLE FM
+  source_url: https://slukhay.com/uk/stations/style-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: subsonic-radio-background-30462.png
+  station: SubSonic Radio - Background
+  source_url: https://slukhay.com/uk/stations/subsonic-radio-background-30462
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: suchasni-khity.png
+  station: Люкс ФМ – Сучасні хіти
+  source_url: https://slukhay.com/uk/stations/suchasni-khity
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: sun-fm-fresh.png
+  station: SUN FM Fresh
+  source_url: https://slukhay.com/uk/stations/sun-fm-fresh
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: sun-fm-gold.png
+  station: SUN FM Gold
+  source_url: https://slukhay.com/uk/stations/sun-fm-gold
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: sun-fm-plyus.png
+  station: SUN FM Плюс
+  source_url: https://slukhay.com/uk/stations/sun-fm-plyus
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: sun-fm-rock.png
+  station: SUN FM Rock
+  source_url: https://slukhay.com/uk/stations/sun-fm-rock
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: sun-fm-ukraine.png
+  station: SUN FM
+  source_url: https://slukhay.com/uk/stations/sun-fm-ukraine
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: sunshine-live.png
+  station: Sunshine Live
+  source_url: https://slukhay.com/uk/stations/sunshine-live
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: svit-fm.png
+  station: Світ ФМ
+  source_url: https://slukhay.com/uk/stations/svit-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: svitle-radio-emmanuyil.png
+  station: Світле Радіо Еммануїл
+  source_url: https://slukhay.com/uk/stations/svitle-radio-emmanuyil
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: synthetic-fm-the-new-italo-generation-sound.png
+  station: Synthetic FM The New Italo generation sound
+  source_url: https://slukhay.com/uk/stations/synthetic-fm-the-new-italo-generation-sound
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: synthetic-fm.png
+  station: Synthetic FM
+  source_url: https://slukhay.com/uk/stations/synthetic-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: teren-fm.png
+  station: Терен FM
+  source_url: https://slukhay.com/uk/stations/teren-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: ternopilska-khvylya.png
+  station: Тернопільська Хвиля
+  source_url: https://slukhay.com/uk/stations/ternopilska-khvylya
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: tim-fm.png
+  station: ТІМ-FM
+  source_url: https://slukhay.com/uk/stations/tim-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: tok-fm-31658.png
+  station: TOK FM
+  source_url: https://slukhay.com/uk/stations/tok-fm-31658
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: tomorrowland-one-world-radio.png
+  station: Tomorrowland One World Radio
+  source_url: https://slukhay.com/uk/stations/tomorrowland-one-world-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: top-100-club-charts.png
+  station: TOP 100 CLUB CHARTS
+  source_url: https://slukhay.com/uk/stations/top-100-club-charts
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: topradio-kamyanske.png
+  station: Топ Радіо
+  source_url: https://slukhay.com/uk/stations/topradio-kamyanske
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: topradio.png
+  station: TopRadio
+  source_url: https://slukhay.com/uk/stations/topradio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: trance-by-rautemusik-rmfm.png
+  station: __TRANCE__ by rautemusik (rm.fm)
+  source_url: https://slukhay.com/uk/stations/trance-by-rautemusik-rmfm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: trance-is-star-radio.png
+  station: TRANCE IS STAR RADIO
+  source_url: https://slukhay.com/uk/stations/trance-is-star-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: trapfm.png
+  station: Trap.FM
+  source_url: https://slukhay.com/uk/stations/trapfm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: triple-j-nsw.png
+  station: Triple J NSW
+  source_url: https://slukhay.com/uk/stations/triple-j-nsw
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: trk-lemberg.png
+  station: ТРК Lemberg
+  source_url: https://slukhay.com/uk/stations/trk-lemberg
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: trojka.png
+  station: Trojka
+  source_url: https://slukhay.com/uk/stations/trojka
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: true-black-metal-radio-32007.png
+  station: True Black Metal Radio
+  source_url: https://slukhay.com/uk/stations/true-black-metal-radio-32007
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: tunemo-fm.png
+  station: Tunemo FM
+  source_url: https://slukhay.com/uk/stations/tunemo-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: tva-fm-chernivtsi.png
+  station: TVA FM Чернівці
+  source_url: https://slukhay.com/uk/stations/tva-fm-chernivtsi
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: tvoye-radio-35372.png
+  station: Твоє радіо
+  source_url: https://slukhay.com/uk/stations/tvoye-radio-35372
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: ua-ukrayinske-radio-holos-donbasu.png
+  station: 'UA: Українське радіо. Голос Донбасу'
+  source_url: https://slukhay.com/uk/stations/ua-ukrayinske-radio-holos-donbasu
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: ucrania-fm.png
+  station: Ucrania FM
+  source_url: https://slukhay.com/uk/stations/ucrania-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: ukh-radio-35376.png
+  station: Ух радіо
+  source_url: https://slukhay.com/uk/stations/ukh-radio-35376
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: ukrayinske-radio.png
+  station: Українське радіо
+  source_url: https://slukhay.com/uk/stations/ukrayinske-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: ukrayinski-khity.png
+  station: Люкс ФМ – Українські хіти
+  source_url: https://slukhay.com/uk/stations/ukrayinski-khity
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: ulyublene-radio-vashoyi-hromady-horodyshche.png
+  station: Улюблене Радіо Вашої громади (Городище)
+  source_url: https://slukhay.com/uk/stations/ulyublene-radio-vashoyi-hromady-horodyshche
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: urban-hitz-radio.png
+  station: Urban Hitz Radio
+  source_url: https://slukhay.com/uk/stations/urban-hitz-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: urban-space-radio.png
+  station: Urban Space Radio
+  source_url: https://slukhay.com/uk/stations/urban-space-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: urc-radio-43701.png
+  station: URC радіо
+  source_url: https://slukhay.com/uk/stations/urc-radio-43701
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: vanda-fm-ukrayina.png
+  station: Ванда FM Україна
+  source_url: https://slukhay.com/uk/stations/vanda-fm-ukrayina
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: venice-classic-radio-32362.png
+  station: Venice Classic Radio
+  source_url: https://slukhay.com/uk/stations/venice-classic-radio-32362
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: vilne-radio-korolivskoho-mista.png
+  station: Вільне Радіо Королівського Міста
+  source_url: https://slukhay.com/uk/stations/vilne-radio-korolivskoho-mista
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: virgin-radio-rock-ballads.png
+  station: Virgin Radio Rock Ballads
+  source_url: https://slukhay.com/uk/stations/virgin-radio-rock-ballads
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: vyshnya-fm.png
+  station: Вишня - ФМ
+  source_url: https://slukhay.com/uk/stations/vyshnya-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: w-llm-the-void.png
+  station: W-LLM The Void
+  source_url: https://slukhay.com/uk/stations/w-llm-the-void
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: whispering-solo-piano-radio.png
+  station: Whispering Solo Piano Radio
+  source_url: https://slukhay.com/uk/stations/whispering-solo-piano-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: wolf-music-deep-house-radio.png
+  station: Wolf Music Deep House Radio
+  source_url: https://slukhay.com/uk/stations/wolf-music-deep-house-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: x-radio-39835.png
+  station: X Radio
+  source_url: https://slukhay.com/uk/stations/x-radio-39835
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: yantarnefm.png
+  station: YANTARNE.FM
+  source_url: https://slukhay.com/uk/stations/yantarnefm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: yavir-fm.png
+  station: Явір FM
+  source_url: https://slukhay.com/uk/stations/yavir-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: yedyni-novyny.png
+  station: Єдині новини
+  source_url: https://slukhay.com/uk/stations/yedyni-novyny
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: z100-new-yorks-1-hit-music-station-whtz.png
+  station: 'Z100 - New York''s #1 Hit Music Station WHTZ'
+  source_url: https://slukhay.com/uk/stations/z100-new-yorks-1-hit-music-station-whtz
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: zakarpattya-fm.png
+  station: Закарпаття ФМ
+  source_url: https://slukhay.com/uk/stations/zakarpattya-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: zakhid-fm.png
+  station: Захід ФМ+
+  source_url: https://slukhay.com/uk/stations/zakhid-fm
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: zakhidnyy-polyus.png
+  station: Західний полюс
+  source_url: https://slukhay.com/uk/stations/zakhidnyy-polyus
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: zoloti-khity.png
+  station: Люкс ФМ – Золоті хіти
+  source_url: https://slukhay.com/uk/stations/zoloti-khity
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
+- file: zvychayne-ukrayinomovne-radio.png
+  station: Звичайне україномовне радіо
+  source_url: https://slukhay.com/uk/stations/zvychayne-ukrayinomovne-radio
+  basis: permission
+  terms: Слухай UA (slukhay.com) allowed the VAG Flash project to use the station logos from its website; reply to the project owner on 2026-12-11.
+  date: 2026-12-11
+  attribution: 'Логотип: Слухай UA (slukhay.com)'
